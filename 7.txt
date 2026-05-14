@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic DOM Example</title>
+
+</head>
+
+<body>
+
+    <h1>JavaScript DOM Example</h1>
+
+    <button onclick="showContent()">
+        Click Me
+    </button>
+
+    <div id="content">
+        Dynamic content will appear here.
+    </div>
+
+    <script>
+
+        function showContent() {
+
+            let contentDiv = document.getElementById("content");
+
+            let currentDate = new Date();
+
+            contentDiv.innerHTML =
+                "<h2>Hello User!</h2>" +
+                "<p>Current Date and Time:</p>" +
+                "<b>" + currentDate + "</b>";
+        }
+
+    </script>
+
+</body>
+</html>
